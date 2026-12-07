@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -274,12 +275,13 @@
       color: var(--green);
     }
 
-    /* Selected Work */
+    /* Selected Projects */
 
     .project-list {
       display: flex;
       flex-direction: column;
       gap: 24px;
+      width: 100%;
     }
 
     .project-item {
@@ -287,6 +289,7 @@
       grid-template-columns: 1.2fr 1fr;
       gap: 36px;
       align-items: center;
+      width: 100%;
       padding: 36px;
       background-color: var(--cream-dark);
       border: 1px solid var(--border);
@@ -336,6 +339,11 @@
       border-bottom: 1.5px solid var(--yellow);
       padding-bottom: 2px;
       display: inline-block;
+      transition: color 0.2s ease;
+    }
+
+    .project-link:hover {
+      color: var(--green-muted);
     }
 
     /* About Section */
@@ -583,7 +591,7 @@
       </div>
     </section>
 
-    <!-- Selected Work Section -->
+    <!-- Selected Projects Section -->
     <section id="work" class="section">
       <div class="container">
 
@@ -596,14 +604,13 @@
 
         <div class="project-list">
 
-          <!-- Shopify Project -->
+          <!-- Project 1: Vesper Tea -->
           <article class="project-item">
 
             <div class="project-preview">
-              <span>Vesper tea website</span>
-
+              <span>Vesper Tea Website</span>
               <small style="opacity: 0.7; margin-top: 6px;">
-            
+                Artisanal Tea Brand Concept
               </small>
             </div>
 
@@ -632,11 +639,11 @@
 
           </article>
 
-          <!-- Website Project -->
+          <!-- Project 2: Black Friday -->
           <article class="project-item">
 
             <div class="project-preview yellow-accent">
-              <span>Black Friday </span>
+              <span>Black Friday</span>
 
               <small style="opacity: 0.75; margin-top: 6px;">
                 Minimalist Static Landing Page
@@ -645,71 +652,63 @@
 
             <div class="project-info">
               <span class="section-label">
-                Landing Page
+                Shopify Landing Page
               </span>
 
-              <h3>Minimalist Specialist Website</h3>
+              <h3>Black Friday Campaign Page</h3>
 
               <p>
-        
+                A custom Shopify campaign landing page designed
+                for a seasonal promotion, featuring a clean
+                layout and a focused shopping experience.
               </p>
 
-             <a
-  href="https://emma-karapetyan-rszn12yf.myshopify.com/pages/about-us?view=black-friday"
-  target="_blank"
-  rel="noopener noreferrer"
-  class="project-link"
->
-  View Live Page &rarr;
-</a>
-<div class="project-list">
+              <a
+                href="https://emma-karapetyan-rszn12yf.myshopify.com/pages/about-us?view=black-friday"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View Live Page &rarr;
+              </a>
+            </div>
 
-  <!-- Shopify Project -->
-  <article class="project-item">
-    <!-- Your existing Vesper Tea code -->
-  </article>
+          </article>
 
-  <!-- Black Friday Project -->
-  <article class="project-item">
-    <!-- Your existing Black Friday code -->
-  </article>
+          <!-- Project 3: Birthday Card -->
+          <article class="project-item">
 
-  <!-- Birthday Card Project -->
-  <article class="project-item">
+            <div class="project-preview yellow-accent">
+              <span>Birthday Card</span>
 
-    <div class="project-preview yellow-accent">
-      <span>Birthday Card</span>
-      <small style="opacity: 0.75; margin-top: 6px;">
-        Interactive Digital Experience
-      </small>
-    </div>
+              <small style="opacity: 0.75; margin-top: 6px;">
+                Interactive Digital Experience
+              </small>
+            </div>
 
-    <div class="project-info">
-      <span class="section-label">
-        Front-End Development
-      </span>
+            <div class="project-info">
+              <span class="section-label">
+                Front-End Development
+              </span>
 
-      <h3>Interactive Birthday Card</h3>
+              <h3>Interactive Birthday Card</h3>
 
-      <p>
-        A personalized interactive birthday card built with
-        HTML, CSS, and JavaScript, featuring a playful design
-        and engaging user experience.
-      </p>
+              <p>
+                A personalized interactive birthday card built with
+                HTML, CSS, and JavaScript, featuring a playful design
+                and engaging user experience.
+              </p>
 
-      <a
-        href="https://emma97-byte.github.io/birthday-card/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="project-link"
-      >
-        View Live Project &rarr;
-      </a>
-    </div>
+              <a
+                href="https://emma97-byte.github.io/birthday-card/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View Live Project &rarr;
+              </a>
+            </div>
 
-  </article>
-
-</div>
           </article>
 
         </div>
@@ -800,12 +799,9 @@
           or custom landing page.
         </p>
 
-        <a
-  href="#about"
-  class="btn btn-secondary"
->
-  Get in Touch
-</a>
+        <a href="#about" class="btn btn-secondary">
+          Get in Touch
+        </a>
 
       </div>
 
@@ -816,13 +812,13 @@
         </span>
 
         <div class="socials">
-
           <a
-            href="https://github.com/"
+            href="https://github.com/emma97-byte"
             target="_blank"
             rel="noopener noreferrer"
           >
-
+            GitHub
+          </a>
         </div>
 
       </div>
