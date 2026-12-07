@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -310,17 +311,6 @@
       overflow: hidden;
     }
 
-    /* Vesper Tea Screenshot */
-
-    .project-image {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      object-fit: cover;
-      object-position: center;
-      display: block;
-      border-radius: 6px;
-    }
-
     .project-preview.yellow-accent {
       background-color: var(--yellow-soft);
       color: var(--green);
@@ -617,11 +607,13 @@
           <!-- Project 1: Vesper Tea -->
           <article class="project-item">
 
-            <img
-              class="project-image"
-              src="vesp1.PNG"
-              alt="Vesper Tea Shopify storefront preview"
-            />
+            <div class="project-preview">
+              <span>Vesper Tea Website</span>
+
+              <small style="opacity: 0.7; margin-top: 6px;">
+                Artisanal Tea Brand Concept
+              </small>
+            </div>
 
             <div class="project-info">
               <span class="section-label">
@@ -826,6 +818,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
+            GitHub
           </a>
         </div>
 
@@ -835,4 +828,3 @@
 
 </body>
 </html>
-
