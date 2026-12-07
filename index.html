@@ -3,10 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Creative Web Designer & Shopify Specialist</title>
+
+  <title>Emma Karapetyan | Shopify & E-commerce Specialist</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
   <style>
     :root {
       --cream: #FBF9F3;
@@ -54,6 +58,7 @@
     }
 
     /* Navigation */
+
     header {
       padding: 28px 0;
       border-bottom: 1px solid var(--border);
@@ -95,6 +100,7 @@
     }
 
     /* Hero Section */
+
     .hero {
       padding: 110px 0 90px;
       border-bottom: 1px solid var(--border);
@@ -129,7 +135,10 @@
 
     .hero h1 em {
       font-style: italic;
-      background: linear-gradient(transparent 62%, var(--yellow-soft) 62%);
+      background: linear-gradient(
+        transparent 62%,
+        var(--yellow-soft) 62%
+      );
       padding: 0 4px;
     }
 
@@ -176,7 +185,8 @@
       transform: translateY(-2px);
     }
 
-    /* Services Section */
+    /* General Sections */
+
     .section {
       padding: 90px 0;
       border-bottom: 1px solid var(--border);
@@ -204,9 +214,14 @@
       font-size: clamp(2rem, 4vw, 2.8rem);
     }
 
+    /* Services */
+
     .grid-2 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(
+        auto-fit,
+        minmax(300px, 1fr)
+      );
       gap: 28px;
     }
 
@@ -260,6 +275,7 @@
     }
 
     /* Selected Work */
+
     .project-list {
       display: flex;
       flex-direction: column;
@@ -322,16 +338,30 @@
       display: inline-block;
     }
 
-    /* About & Approach */
+    /* About Section */
+
     .about-grid {
       display: grid;
-      grid-template-columns: 1fr 1.2fr;
+      grid-template-columns:
+        minmax(240px, 0.85fr)
+        minmax(0, 1.4fr);
       gap: 48px;
-      align-items: start;
+      align-items: center;
+    }
+
+    .about-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 35%;
+      display: block;
+      border-radius: 10px;
+      border: 1px solid var(--border);
     }
 
     .about-grid h2 {
       font-size: clamp(2rem, 4vw, 2.7rem);
+      margin-bottom: 22px;
     }
 
     .about-text p {
@@ -340,7 +370,27 @@
       font-size: 1rem;
     }
 
+    .about-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      margin-top: 28px;
+      color: var(--green);
+      font-size: 0.9rem;
+    }
+
+    .about-contact a {
+      border-bottom: 1px solid var(--yellow);
+      padding-bottom: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    .about-contact a:hover {
+      color: var(--green-muted);
+    }
+
     /* Footer / Contact */
+
     footer {
       padding: 90px 0 50px;
       text-align: center;
@@ -381,28 +431,55 @@
       gap: 24px;
     }
 
+    /* Responsive Design */
+
     @media (max-width: 768px) {
-      .project-item, .about-grid {
+      .project-item,
+      .about-grid {
         grid-template-columns: 1fr;
       }
+
+      .about-photo {
+        max-width: 420px;
+        margin: 0 auto;
+      }
+
       .nav-links {
         display: none;
       }
+
       .hero {
         padding: 70px 0 60px;
+      }
+
+      .section {
+        padding: 65px 0;
+      }
+
+      .project-item {
+        padding: 24px;
+        gap: 24px;
+      }
+
+      .footer-bottom {
+        justify-content: center;
+        text-align: center;
       }
     }
   </style>
 </head>
+
 <body>
 
+  <!-- Header -->
   <header>
     <div class="container">
       <nav>
         <a href="#" class="logo">
           <span class="logo-dot"></span>
-          Your Name
+          Emma Karapetyan
         </a>
+
         <div class="nav-links">
           <a href="#services">Services</a>
           <a href="#work">Selected Work</a>
@@ -414,25 +491,45 @@
   </header>
 
   <main>
-    <!-- Hero -->
+
+    <!-- Hero Section -->
     <section class="hero">
       <div class="container">
+
         <div class="badge">
           <span class="badge-indicator"></span>
           Available for Shopify & Web Projects
         </div>
-        <h1>Creative web designer crafting thoughtful <em>Shopify stores</em> & high-converting <em>landing pages</em>.</h1>
-        <p>I combine minimalist aesthetics with clean front-end code to help independent brands launch fast, memorable, and easy-to-manage online experiences.</p>
+
+        <h1>
+          Creative web designer crafting thoughtful
+          <em>Shopify stores</em> &
+          high-converting <em>landing pages</em>.
+        </h1>
+
+        <p>
+          I combine minimalist aesthetics with clean front-end
+          code to help independent brands launch fast, memorable,
+          and easy-to-manage online experiences.
+        </p>
+
         <div class="cta-group">
-          <a href="#work" class="btn btn-primary">View Selected Work</a>
-          <a href="#contact" class="btn btn-secondary">Start a Project</a>
+          <a href="#work" class="btn btn-primary">
+            View Selected Work
+          </a>
+
+          <a href="#contact" class="btn btn-secondary">
+            Start a Project
+          </a>
         </div>
+
       </div>
     </section>
 
-    <!-- Services -->
+    <!-- Services Section -->
     <section id="services" class="section">
       <div class="container">
+
         <div class="section-header">
           <div>
             <span class="section-label">Expertise</span>
@@ -441,10 +538,19 @@
         </div>
 
         <div class="grid-2">
+
+          <!-- Service 1 -->
           <div class="card">
             <span class="card-number">01</span>
+
             <h3>Shopify Store Design & Custom Liquid</h3>
-            <p></p>
+
+            <p>
+              I design and customize Shopify storefronts with
+              thoughtful layouts, custom Liquid sections,
+              and a smooth shopping experience.
+            </p>
+
             <div class="tags">
               <span class="tag">Shopify 2.0</span>
               <span class="tag">Liquid</span>
@@ -453,10 +559,18 @@
             </div>
           </div>
 
+          <!-- Service 2 -->
           <div class="card">
             <span class="card-number">02</span>
+
             <h3>Bespoke Landing Pages</h3>
-            <p></p>
+
+            <p>
+              I build responsive landing pages with clean
+              structure, elegant typography, and carefully
+              crafted front-end details.
+            </p>
+
             <div class="tags">
               <span class="tag">HTML5 & CSS3</span>
               <span class="tag">JavaScript</span>
@@ -464,13 +578,15 @@
               <span class="tag">GitHub Pages</span>
             </div>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- Selected Work -->
+    <!-- Selected Work Section -->
     <section id="work" class="section">
       <div class="container">
+
         <div class="section-header">
           <div>
             <span class="section-label">Portfolio</span>
@@ -478,72 +594,207 @@
           </div>
         </div>
 
-      <div class="project-list">
-  <article class="project-item">
-    <div class="project-preview">
-      <span>Vesper tea website</span>
-      <small style="opacity: 0.7; margin-top: 6px;">Shopify Dawn Theme & Custom Liquid</small>
-    </div>
-    <div class="project-info">
-      <span class="section-label">Shopify E-Commerce</span>
-      <h3>Artisanal Tea Brand Concept</h3>
-      <p>Custom Shopify storefront featuring bespoke Liquid sections, subscription toggles, and minimalist branding.</p>
-      <a href="https://emma-karapetyan-rszn12yf.myshopify.com/" target="_blank" rel="noopener noreferrer" class="project-link">
-        View Live Site &rarr;
-      </a>
-    </div>
-  </article>
-</div>
+        <div class="project-list">
 
+          <!-- Shopify Project -->
           <article class="project-item">
+
+            <div class="project-preview">
+              <span>Vesper tea website</span>
+
+              <small style="opacity: 0.7; margin-top: 6px;">
+                Shopify Dawn Theme & Custom Liquid
+              </small>
+            </div>
+
+            <div class="project-info">
+              <span class="section-label">
+                Shopify E-Commerce
+              </span>
+
+              <h3>Artisanal Tea Brand Concept</h3>
+
+              <p>
+                Custom Shopify storefront featuring bespoke
+                Liquid sections, subscription toggles,
+                and minimalist branding.
+              </p>
+
+              <a
+                href="https://emma-karapetyan-rszn12yf.myshopify.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View Live Site &rarr;
+              </a>
+            </div>
+
+          </article>
+
+          <!-- Website Project -->
+          <article class="project-item">
+
             <div class="project-preview yellow-accent">
               <span>Private Practice Portfolio</span>
-              <small style="opacity: 0.75; margin-top: 6px;">Minimalist Static Landing Page</small>
+
+              <small style="opacity: 0.75; margin-top: 6px;">
+                Minimalist Static Landing Page
+              </small>
             </div>
+
             <div class="project-info">
-              <span class="section-label">Landing Page</span>
+              <span class="section-label">
+                Landing Page
+              </span>
+
               <h3>Minimalist Specialist Website</h3>
-              <p>A serene, structured one-page portfolio and booking site crafted with semantic HTML and custom CSS for clarity, warmth, and effortless navigation.</p>
-              <a href="#contact" class="project-link">View Case Study &rarr;</a>
+
+              <p>
+                A serene, structured one-page portfolio and
+                booking site crafted with semantic HTML and
+                custom CSS for clarity, warmth, and effortless
+                navigation.
+              </p>
+
+              <a href="#contact" class="project-link">
+                View Case Study &rarr;
+              </a>
             </div>
+
           </article>
+
         </div>
       </div>
     </section>
 
-    <!-- About -->
+    <!-- About Section -->
     <section id="about" class="section">
       <div class="container">
+
         <div class="about-grid">
+
+          <!-- Your Portrait -->
+          <img
+            class="about-photo"
+            src="assets/emma-portrait.webp"
+            alt="Portrait of Emma Karapetyan"
+          />
+
+          <!-- About Text -->
           <div>
-            <span class="section-label">Approach</span>
-            <h2>Simplicity with intention.</h2>
-          </div>
-          <div class="about-text">
-            <p>Good web design removes friction. Whether building an online shop in Shopify or coding a standalone landing page from scratch, I focus on clear visual hierarchy, balanced typography, and lightweight performance.</p>
-            <p>Every detail—from spacing and color harmony to mobile responsiveness—is tailored to reflect the character of your brand without unnecessary clutter.</p>
+
+            <span class="section-label">
+              About me
+            </span>
+
+            <h2>
+              Shopify &amp; E-commerce Specialist
+            </h2>
+
+            <div class="about-text">
+              <p>
+                Hello, I am Emma — a Shopify and e-commerce
+                specialist focused on building clean,
+                conversion-ready storefronts that feel
+                effortless for shoppers to explore. I craft
+                high-converting landing pages, customize
+                themes with Liquid code, and tailor front-end
+                experiences using HTML, CSS, and JavaScript.
+                By pairing structured layout design with
+                practical store management and optimization,
+                I help brands turn traffic into loyal customers.
+              </p>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="about-contact" aria-label="Contact details">
+
+              <a href="mailto:karapetyanemma1997@gmail.com">
+                karapetyanemma1997@gmail.com
+              </a>
+
+              <a
+                href="https://wa.me/37433957457"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp: +374 33 957457
+              </a>
+
+              <a
+                href="https://www.instagram.com/emmaazati/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram: @emmaazati
+              </a>
+
+            </div>
+
           </div>
         </div>
       </div>
     </section>
+
   </main>
 
-  <!-- Contact -->
+  <!-- Contact Footer -->
   <footer id="contact">
     <div class="container">
+
       <div class="footer-box">
+
         <h2>Have a project in mind?</h2>
-        <p>Let’s collaborate on your next Shopify store or custom landing page.</p>
-        <a href="mailto:hello@yourdomain.com" class="btn btn-secondary">hello@yourdomain.com</a>
+
+        <p>
+          Let’s collaborate on your next Shopify store
+          or custom landing page.
+        </p>
+
+        <a
+          href="mailto:karapetyanemma1997@gmail.com"
+          class="btn btn-secondary"
+        >
+          Get in Touch
+        </a>
+
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 Your Name. Built with clean code.</span>
+
+        <span>
+          &copy; 2026 Emma Karapetyan. Built with clean code.
+        </span>
+
         <div class="socials">
-          <a href="https://github.com/" target="_blank">GitHub</a>
-          <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
-          <a href="https://instagram.com/" target="_blank">Instagram</a>
+
+          <a
+            href="https://github.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://linkedin.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+
+          <a
+            href="https://www.instagram.com/emmaazati/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
+
         </div>
+
       </div>
     </div>
   </footer>
